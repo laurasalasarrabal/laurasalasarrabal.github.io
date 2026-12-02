@@ -1,0 +1,987 @@
+
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Portfolio técnico de administración de sistemas, infraestructura cloud, redes, seguridad y automatización.">
+    <meta name="theme-color" content="#080b14">
+
+    <title>SYS.PORTFOLIO | Systems & Networking</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+    <script src="projects.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- FONDO DECORATIVO -->
+
+    <div class="background-grid" aria-hidden="true"></div>
+    <div class="background-glow glow-purple" aria-hidden="true"></div>
+    <div class="background-glow glow-blue" aria-hidden="true"></div>
+
+    <!-- NAVEGACIÓN -->
+
+    <header class="header" id="header">
+        <nav class="navbar container" aria-label="Navegación principal">
+
+            <a href="#inicio" class="brand">
+                <span class="brand-icon">
+                    <i data-lucide="terminal"></i>
+                </span>
+
+                <span>SYS<span class="accent">.</span>PORTFOLIO</span>
+            </a>
+
+            <div class="nav-links" id="nav-links">
+                <a href="#inicio" class="nav-link active">Inicio</a>
+                <a href="#sobre-mi" class="nav-link">Sobre mí</a>
+                <a href="#proyectos" class="nav-link">Proyectos</a>
+                <a href="#tecnologias" class="nav-link">Tecnologías</a>
+                <a href="#documentacion" class="nav-link">Documentación</a>
+            </div>
+
+            <div class="nav-actions">
+
+                <button id="theme-toggle"
+                        class="icon-button"
+                        type="button"
+                        aria-label="Cambiar tema">
+                    <i data-lucide="sun"></i>
+                </button>
+
+                <a href="https://github.com/laurasalasarrabal"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="github-button"
+                   aria-label="Ver perfil de GitHub">
+                    <i data-lucide="github"></i>
+                    <span>GitHub</span>
+                </a>
+
+                <button id="menu-toggle"
+                        class="icon-button menu-toggle"
+                        type="button"
+                        aria-label="Abrir menú"
+                        aria-controls="nav-links"
+                        aria-expanded="false">
+                    <i data-lucide="menu"></i>
+                </button>
+
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PRESENTACIÓN PRINCIPAL -->
+
+        <section class="hero container" id="inicio">
+
+            <div class="hero-content">
+
+                <div class="status-label">
+                    <span class="status-dot"></span>
+                    TECHNICAL PORTFOLIO / ASIR
+                </div>
+
+                <p class="eyebrow">
+                    SYSTEMS · NETWORKING · CLOUD
+                </p>
+
+                <h1>
+                    Engineering the
+                    <span class="gradient-text">
+                        digital infrastructure.
+                    </span>
+                </h1>
+
+                <p class="hero-description">
+                    Un espacio dedicado a la administración de sistemas,
+                    la infraestructura cloud, la seguridad informática,
+                    las redes y la automatización.
+                </p>
+
+                <p class="hero-secondary">
+                    Aprender, construir, documentar y mejorar.
+                    Transformando conocimientos técnicos en proyectos reales.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#proyectos" class="button button-primary">
+                        Explorar proyectos
+                        <i data-lucide="arrow-up-right"></i>
+                    </a>
+
+                    <a href="https://github.com/laurasalasarrabal"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="button button-secondary">
+                        <i data-lucide="github"></i>
+                        Ver GitHub
+                    </a>
+
+                </div>
+
+                <div class="hero-technologies">
+                    <span>LINUX</span>
+                    <span>DOCKER</span>
+                    <span>CLOUD</span>
+                    <span>NETWORKING</span>
+                    <span>SECURITY</span>
+                </div>
+
+            </div>
+
+            <!-- TERMINAL DECORATIVA -->
+
+            <div class="hero-visual">
+
+                <div class="terminal-window">
+
+                    <div class="terminal-header">
+
+                        <div class="terminal-controls">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                        </div>
+
+                        <span class="terminal-title">
+                            portfolio@sysadmin:~
+                        </span>
+
+                        <i data-lucide="terminal"></i>
+
+                    </div>
+
+                    <div class="terminal-body">
+
+                        <p>
+                            <span class="terminal-prompt">$</span>
+                            whoami
+                        </p>
+
+                        <p class="terminal-output">
+                            Systems Administration Student
+                        </p>
+
+                        <p>
+                            <span class="terminal-prompt">$</span>
+                            cat interests.txt
+                        </p>
+
+                        <p class="terminal-output">
+                            Linux Administration<br>
+                            Cloud Infrastructure<br>
+                            Networking & Security<br>
+                            Automation & DevOps
+                        </p>
+
+                        <p>
+                            <span class="terminal-prompt">$</span>
+                            cat mission.txt
+                        </p>
+
+                        <p class="terminal-output terminal-highlight">
+                            Learn. Build. Automate. Improve.
+                        </p>
+
+                        <p>
+                            <span class="terminal-prompt">$</span>
+                            <span class="terminal-cursor"></span>
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="floating-card floating-linux">
+                    <i data-lucide="terminal"></i>
+                    <span>Linux Systems</span>
+                </div>
+
+                <div class="floating-card floating-cloud">
+                    <i data-lucide="cloud"></i>
+                    <span>Cloud Infrastructure</span>
+                </div>
+
+                <div class="floating-card floating-security">
+                    <i data-lucide="shield-check"></i>
+                    <span>Network Security</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- INDICADORES -->
+
+        <section class="metrics-section container"
+                 aria-label="Resumen del portfolio">
+
+            <div class="metric-card">
+                <i data-lucide="folder-git-2"></i>
+                <strong id="project-count">—</strong>
+                <span>Proyectos técnicos</span>
+            </div>
+
+            <div class="metric-card">
+                <i data-lucide="layers"></i>
+                <strong id="category-count">6</strong>
+                <span>Áreas profesionales</span>
+            </div>
+
+            <div class="metric-card">
+                <i data-lucide="server"></i>
+                <strong>ASIR</strong>
+                <span>Systems Administration</span>
+            </div>
+
+            <div class="metric-card">
+                <i data-lucide="book-open"></i>
+                <strong>Docs</strong>
+                <span>Documentación técnica</span>
+            </div>
+
+        </section>
+
+        <!-- SOBRE MÍ -->
+
+        <section class="section container" id="sobre-mi">
+
+            <div class="section-heading">
+                <span class="section-number">01 / ABOUT</span>
+                <h2>Más allá del código.</h2>
+
+                <p>
+                    Conocimientos técnicos aplicados a la administración
+                    y gestión de infraestructura informática.
+                </p>
+            </div>
+
+            <div class="about-grid">
+
+                <article class="about-card about-main">
+
+                    <div class="card-icon">
+                        <i data-lucide="user-round"></i>
+                    </div>
+
+                    <h3>Sobre este portfolio</h3>
+
+                    <p>
+                        Soy estudiante de Administración de Sistemas
+                        Informáticos en Red (ASIR), con interés en los
+                        sistemas Linux, la infraestructura cloud,
+                        la seguridad informática y la automatización.
+                    </p>
+
+                    <p>
+                        Este portfolio reúne proyectos, laboratorios,
+                        configuraciones, scripts y documentación técnica
+                        desarrollados durante mi formación.
+                    </p>
+
+                    <a href="https://github.com/laurasalasarrabal"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="text-link">
+                        Conocer mi GitHub
+                        <i data-lucide="arrow-up-right"></i>
+                    </a>
+
+                </article>
+
+                <article class="about-card">
+
+                    <div class="card-icon">
+                        <i data-lucide="target"></i>
+                    </div>
+
+                    <h3>Objetivos</h3>
+
+                    <ul class="feature-list">
+                        <li>Administrar infraestructura informática.</li>
+                        <li>Desplegar servicios de forma reproducible.</li>
+                        <li>Aplicar buenas prácticas de seguridad.</li>
+                        <li>Automatizar tareas administrativas.</li>
+                        <li>Documentar soluciones técnicas.</li>
+                    </ul>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ÁREAS PROFESIONALES -->
+
+        <section class="section container" id="areas">
+
+            <div class="section-heading">
+                <span class="section-number">02 / SPECIALIZATION</span>
+                <h2>Áreas de especialización</h2>
+
+                <p>
+                    Explora los proyectos según su ámbito tecnológico.
+                </p>
+            </div>
+
+            <div class="category-grid">
+
+                <button class="category-card category-security"
+                        type="button"
+                        data-category="security">
+
+                    <span class="category-icon">
+                        <i data-lucide="shield-check"></i>
+                    </span>
+
+                    <span class="category-index">01</span>
+
+                    <h3>Seguridad y redes</h3>
+
+                    <p>
+                        SSH, firewalls, bastionado,
+                        acceso seguro y seguridad perimetral.
+                    </p>
+
+                    <span class="category-link">
+                        Explorar proyectos
+                        <i data-lucide="arrow-up-right"></i>
+                    </span>
+
+                </button>
+
+                <button class="category-card category-cloud"
+                        type="button"
+                        data-category="cloud">
+
+                    <span class="category-icon">
+                        <i data-lucide="cloud"></i>
+                    </span>
+
+                    <span class="category-index">02</span>
+
+                    <h3>Cloud y virtualización</h3>
+
+                    <p>
+                        Oracle Cloud, VPS, Docker,
+                        máquinas virtuales y contenedores.
+                    </p>
+
+                    <span class="category-link">
+                        Explorar proyectos
+                        <i data-lucide="arrow-up-right"></i>
+                    </span>
+
+                </button>
+
+                <button class="category-card category-systems"
+                        type="button"
+                        data-category="systems">
+
+                    <span class="category-icon">
+                        <i data-lucide="server"></i>
+                    </span>
+
+                    <span class="category-index">03</span>
+
+                    <h3>Administración de sistemas</h3>
+
+                    <p>
+                        Linux, Windows Server, Active Directory
+                        y servicios de administración remota.
+                    </p>
+
+                    <span class="category-link">
+                        Explorar proyectos
+                        <i data-lucide="arrow-up-right"></i>
+                    </span>
+
+                </button>
+
+                <button class="category-card category-docs"
+                        type="button"
+                        data-category="documentation">
+
+                    <span class="category-icon">
+                        <i data-lucide="book-open"></i>
+                    </span>
+
+                    <span class="category-index">04</span>
+
+                    <h3>Gestión del conocimiento</h3>
+
+                    <p>
+                        GitBook, Wiki.js, BookStack,
+                        Markdown y documentación técnica.
+                    </p>
+
+                    <span class="category-link">
+                        Explorar proyectos
+                        <i data-lucide="arrow-up-right"></i>
+                    </span>
+
+                </button>
+
+                <button class="category-card category-web"
+                        type="button"
+                        data-category="web">
+
+                    <span class="category-icon">
+                        <i data-lucide="globe"></i>
+                    </span>
+
+                    <span class="category-index">05</span>
+
+                    <h3>Infraestructura web</h3>
+
+                    <p>
+                        Apache, Nginx, PHP, DNS,
+                        proxy inverso y certificados HTTPS.
+                    </p>
+
+                    <span class="category-link">
+                        Explorar proyectos
+                        <i data-lucide="arrow-up-right"></i>
+                    </span>
+
+                </button>
+
+                <button class="category-card category-automation"
+                        type="button"
+                        data-category="automation">
+
+                    <span class="category-icon">
+                        <i data-lucide="workflow"></i>
+                    </span>
+
+                    <span class="category-index">06</span>
+
+                    <h3>Automatización y scripting</h3>
+
+                    <p>
+                        Bash, PowerShell, Docker Compose
+                        y automatización de despliegues.
+                    </p>
+
+                    <span class="category-link">
+                        Explorar proyectos
+                        <i data-lucide="arrow-up-right"></i>
+                    </span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- EXPLORADOR DE PROYECTOS -->
+
+        <section class="section container" id="proyectos">
+
+            <div class="section-heading">
+                <span class="section-number">03 / PROJECT EXPLORER</span>
+                <h2>Proyectos técnicos</h2>
+
+                <p>
+                    Laboratorios, despliegues y soluciones de infraestructura.
+                    Utiliza el buscador o los filtros para explorar el contenido.
+                </p>
+            </div>
+
+            <div class="project-toolbar">
+
+                <div class="search-box">
+
+                    <i data-lucide="search"></i>
+
+                    <input type="search"
+                           id="project-search"
+                           placeholder="Buscar proyectos, tecnologías..."
+                           aria-label="Buscar proyectos">
+
+                    <button id="clear-search"
+                            type="button"
+                            class="icon-button"
+                            aria-label="Limpiar búsqueda"
+                            hidden>
+                        <i data-lucide="x"></i>
+                    </button>
+
+                </div>
+
+                <div class="filter-buttons"
+                     aria-label="Filtrar proyectos">
+
+                    <button class="filter-button active"
+                            data-filter="all"
+                            aria-pressed="true">
+                        Todos
+                    </button>
+
+                    <button class="filter-button"
+                            data-filter="security"
+                            aria-pressed="false">
+                        Seguridad
+                    </button>
+
+                    <button class="filter-button"
+                            data-filter="cloud"
+                            aria-pressed="false">
+                        Cloud
+                    </button>
+
+                    <button class="filter-button"
+                            data-filter="systems"
+                            aria-pressed="false">
+                        Sistemas
+                    </button>
+
+                    <button class="filter-button"
+                            data-filter="documentation"
+                            aria-pressed="false">
+                        Documentación
+                    </button>
+
+                    <button class="filter-button"
+                            data-filter="web"
+                            aria-pressed="false">
+                        Web
+                    </button>
+
+                    <button class="filter-button"
+                            data-filter="automation"
+                            aria-pressed="false">
+                        Automatización
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="project-results">
+
+                <span id="results-count" aria-live="polite">
+                    Cargando proyectos...
+                </span>
+
+                <select id="project-sort" aria-label="Ordenar proyectos">
+                    <option value="default">Orden predeterminado</option>
+                    <option value="name">Nombre: A-Z</option>
+                    <option value="category">Por categoría</option>
+                </select>
+
+            </div>
+
+            <!-- Los proyectos se generan desde projects.js -->
+
+            <div id="projects-grid" class="projects-grid"></div>
+
+            <div id="empty-state" class="empty-state" hidden>
+
+                <i data-lucide="search-x"></i>
+
+                <h3>No se han encontrado proyectos</h3>
+
+                <p>Prueba con otra búsqueda o selecciona otra categoría.</p>
+
+                <button id="reset-filters"
+                        type="button"
+                        class="button button-secondary">
+                    Restablecer filtros
+                </button>
+
+            </div>
+
+            <noscript>
+                <p>
+                    Activa JavaScript para utilizar el explorador
+                    interactivo de proyectos.
+                </p>
+            </noscript>
+
+        </section>
+
+        <!-- TECNOLOGÍAS -->
+
+        <section class="section container" id="tecnologias">
+
+            <div class="section-heading">
+                <span class="section-number">04 / TECHNOLOGY STACK</span>
+                <h2>Herramientas y tecnologías</h2>
+
+                <p>
+                    Tecnologías utilizadas durante el desarrollo
+                    de los proyectos y laboratorios.
+                </p>
+            </div>
+
+            <div class="technology-grid">
+
+                <article class="technology-card">
+
+                    <i data-lucide="monitor"></i>
+
+                    <h3>Operating Systems</h3>
+
+                    <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,redhat,windows&theme=dark"
+                         alt="Linux, Ubuntu, Debian, Red Hat y Windows"
+                         loading="lazy">
+
+                    <div class="tech-tags">
+                        <span>Rocky Linux</span>
+                        <span>Windows Server</span>
+                        <span>Ubuntu</span>
+                        <span>Debian</span>
+                    </div>
+
+                </article>
+
+                <article class="technology-card">
+
+                    <i data-lucide="cloud"></i>
+
+                    <h3>Cloud & Virtualization</h3>
+
+                    <img src="https://skillicons.dev/icons?i=docker,aws,nginx&theme=dark"
+                         alt="Docker, AWS y Nginx"
+                         loading="lazy">
+
+                    <div class="tech-tags">
+                        <span>Oracle Cloud</span>
+                        <span>VMware</span>
+                        <span>Proxmox</span>
+                        <span>VirtualBox</span>
+                        <span>Portainer</span>
+                    </div>
+
+                </article>
+
+                <article class="technology-card">
+
+                    <i data-lucide="terminal"></i>
+
+                    <h3>Automation & Development</h3>
+
+                    <img src="https://skillicons.dev/icons?i=bash,powershell,html,css,js&theme=dark"
+                         alt="Bash, PowerShell, HTML, CSS y JavaScript"
+                         loading="lazy">
+
+                    <div class="tech-tags">
+                        <span>Bash</span>
+                        <span>PowerShell</span>
+                        <span>YAML</span>
+                        <span>Docker Compose</span>
+                    </div>
+
+                </article>
+
+                <article class="technology-card">
+
+                    <i data-lucide="database"></i>
+
+                    <h3>Databases & Documentation</h3>
+
+                    <img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,md&theme=dark"
+                         alt="MySQL, PostgreSQL, Git, GitHub y Markdown"
+                         loading="lazy">
+
+                    <div class="tech-tags">
+                        <span>MariaDB</span>
+                        <span>PostgreSQL</span>
+                        <span>GitBook</span>
+                        <span>Wiki.js</span>
+                        <span>BookStack</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- PROYECTO DESTACADO -->
+
+        <section class="section container" id="documentacion">
+
+            <div class="section-heading">
+                <span class="section-number">05 / FEATURED PROJECT</span>
+                <h2>Documentación y conocimiento</h2>
+
+                <p>
+                    La documentación como parte fundamental
+                    de la administración de sistemas.
+                </p>
+            </div>
+
+            <article class="featured-project">
+
+                <div class="featured-content">
+
+                    <span class="featured-label">
+                        <i data-lucide="star"></i>
+                        FEATURED REPOSITORY
+                    </span>
+
+                    <h3>ASIR Knowledge Base</h3>
+
+                    <p>
+                        Plataforma de documentación técnica y gestión
+                        del conocimiento basada en herramientas
+                        colaborativas y servicios autohospedados.
+                    </p>
+
+                    <ul class="feature-list">
+                        <li>Despliegue de BookStack y Wiki.js.</li>
+                        <li>Gestión de servicios mediante Docker.</li>
+                        <li>Documentación centralizada con GitBook.</li>
+                        <li>Diagramas de arquitectura con Mermaid.</li>
+                        <li>Automatización mediante scripts Bash.</li>
+                    </ul>
+
+                    <div class="tech-tags">
+                        <span>Rocky Linux</span>
+                        <span>Docker</span>
+                        <span>BookStack</span>
+                        <span>Wiki.js</span>
+                        <span>GitBook</span>
+                    </div>
+
+                    <div class="featured-actions">
+
+                        <a href="https://github.com/laurasalasarrabal/asir-knowledge-base"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="button button-primary">
+                            <i data-lucide="github"></i>
+                            Repositorio
+                        </a>
+
+                        <a href="https://asir-knowledge-base.gitbook.io/asir-knowledge-base-docs/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="button button-secondary">
+                            <i data-lucide="book-open"></i>
+                            Documentación
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- DIAGRAMA DE ARQUITECTURA -->
+
+                <div class="architecture-panel">
+
+                    <div class="architecture-heading">
+                        <i data-lucide="network"></i>
+                        SYSTEM ARCHITECTURE
+                    </div>
+
+                    <div class="architecture-node">
+                        <i data-lucide="monitor"></i>
+                        Cliente web
+                    </div>
+
+                    <div class="architecture-line"></div>
+
+                    <div class="architecture-node primary-node">
+                        <i data-lucide="server"></i>
+                        Rocky Linux
+                    </div>
+
+                    <div class="architecture-line"></div>
+
+                    <div class="architecture-node">
+                        <i data-lucide="container"></i>
+                        Docker Engine
+                    </div>
+
+                    <div class="architecture-line"></div>
+
+                    <div class="architecture-branches">
+
+                        <div class="architecture-branch">
+
+                            <div class="architecture-node">
+                                <i data-lucide="book-open"></i>
+                                BookStack
+                            </div>
+
+                            <div class="architecture-line"></div>
+
+                            <div class="architecture-node database-node">
+                                <i data-lucide="database"></i>
+                                MariaDB
+                            </div>
+
+                        </div>
+
+                        <div class="architecture-branch">
+
+                            <div class="architecture-node">
+                                <i data-lucide="library"></i>
+                                Wiki.js
+                            </div>
+
+                            <div class="architecture-line"></div>
+
+                            <div class="architecture-node database-node">
+                                <i data-lucide="database"></i>
+                                PostgreSQL
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- CIERRE -->
+
+        <section class="section container">
+
+            <div class="cta-panel">
+
+                <i data-lucide="terminal"></i>
+
+                <span class="eyebrow">CONTINUOUS LEARNING</span>
+
+                <h2>Learn. Build. Automate.</h2>
+
+                <p>
+                    Un portfolio en constante evolución.
+                    Nuevos proyectos, nuevos conocimientos
+                    y nuevas soluciones.
+                </p>
+
+                <a href="https://github.com/laurasalasarrabal?tab=repositories"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="button button-primary">
+                    <i data-lucide="github"></i>
+                    Explorar repositorios
+                    <i data-lucide="arrow-up-right"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- VENTANA DE DETALLES DEL PROYECTO -->
+
+    <dialog id="project-modal"
+            class="project-modal"
+            aria-labelledby="modal-title">
+
+        <div class="modal-header">
+
+            <span class="eyebrow">PROJECT DETAILS</span>
+
+            <button id="modal-close"
+                    type="button"
+                    class="icon-button"
+                    aria-label="Cerrar detalles">
+                <i data-lucide="x"></i>
+            </button>
+
+        </div>
+
+        <div id="modal-content">
+
+            <h2 id="modal-title">Detalles del proyecto</h2>
+
+        </div>
+
+    </dialog>
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+
+                <a href="#inicio" class="brand">
+                    <i data-lucide="terminal"></i>
+                    SYS<span class="accent">.</span>PORTFOLIO
+                </a>
+
+                <p>
+                    Systems Administration · Networking · Cloud
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="https://github.com/laurasalasarrabal"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <i data-lucide="github"></i>
+                    GitHub
+                </a>
+
+                <a href="https://asir-knowledge-base.gitbook.io/asir-knowledge-base-docs/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <i data-lucide="book-open"></i>
+                    GitBook
+                </a>
+
+                <a href="#inicio">
+                    <i data-lucide="arrow-up"></i>
+                    Volver arriba
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+
+            <p>
+                &copy; <span id="current-year">2026</span>
+                SYS.PORTFOLIO
+            </p>
+
+            <p>
+                Built with HTML, CSS & JavaScript · GitHub Pages
+            </p>
+
+        </div>
+
+    </footer>
+
+    <button id="back-to-top"
+            class="back-to-top"
+            type="button"
+            aria-label="Volver arriba"
+            hidden>
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+</body>
+</html>
