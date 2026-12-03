@@ -19,7 +19,7 @@ const PROJECTS = [
             "Configurar la autenticación segura."
         ],
         result: "Entorno de autenticación mediante claves.",
-        github: null,
+        github: "https://github.com/laurasalasarrabal/network-security",
         documentation: null
     },
 
@@ -36,7 +36,7 @@ const PROJECTS = [
             "Comprobar la conectividad."
         ],
         result: "Configuración de red en un entorno de laboratorio.",
-        github: null,
+        github: "https://github.com/laurasalasarrabal/network-security",
         documentation: null
     },
 
@@ -55,7 +55,7 @@ const PROJECTS = [
             "Estudiar mecanismos de protección del servicio."
         ],
         result: "Infraestructura de acceso remoto configurada en máquinas virtuales.",
-        github: null,
+        github: "https://github.com/laurasalasarrabal/network-security",
         documentation: null
     },
 
@@ -74,7 +74,7 @@ const PROJECTS = [
             "Verificar conexiones remotas desde el navegador."
         ],
         result: "Plataforma de administración remota operativa.",
-        github: null,
+        github: "https://github.com/laurasalasarrabal/systems-administration",
         documentation: null
     },
 
@@ -92,7 +92,7 @@ const PROJECTS = [
             "Documentar las medidas de protección."
         ],
         result: "Laboratorio orientado al despliegue seguro de servicios.",
-        github: null,
+        github: "https://github.com/laurasalasarrabal/network-security",
         documentation: null
     },
 
@@ -111,7 +111,7 @@ const PROJECTS = [
             "Supervisar la disponibilidad de los servicios."
         ],
         result: "Infraestructura cloud con servicios Docker desplegados.",
-        github: null,
+        github: "https://github.com/laurasalasarrabal/cloud-infrastructure",
         documentation: null
     },
 
@@ -129,7 +129,7 @@ const PROJECTS = [
             "Relacionar dominios con servicios web."
         ],
         result: "Entorno VPS preparado para alojar aplicaciones y servicios.",
-        github: null,
+        github: "https://github.com/laurasalasarrabal/cloud-infrastructure",
         documentation: null
     },
 
@@ -148,7 +148,7 @@ const PROJECTS = [
             "Administrar servicios contenerizados."
         ],
         result: "Infraestructura web con dominios y conexiones HTTPS configuradas.",
-        github: null,
+        github: "https://github.com/laurasalasarrabal/web-infrastructure",
         documentation: null
     },
 
@@ -167,7 +167,7 @@ const PROJECTS = [
             "Documentar la arquitectura de red."
         ],
         result: "Laboratorio de seguridad perimetral con comprobaciones de conectividad.",
-        github: null,
+        github: "https://github.com/laurasalasarrabal/network-security",
         documentation: null
     },
 
@@ -206,7 +206,7 @@ const PROJECTS = [
             "Trabajar con Windows Server Core."
         ],
         result: "Laboratorio de administración de dominios Windows.",
-        github: null,
+        github: "https://github.com/laurasalasarrabal/systems-administration",
         documentation: null
     },
 
@@ -224,7 +224,7 @@ const PROJECTS = [
             "Utilizar herramientas de monitorización."
         ],
         result: "Colección de actividades de administración y automatización.",
-        github: null,
+        github: "https://github.com/laurasalasarrabal/automation-scripts",
         documentation: null
     },
 
@@ -242,7 +242,7 @@ const PROJECTS = [
             "Configurar entornos de laboratorio."
         ],
         result: "Entorno virtualizado para prácticas de sistemas.",
-        github: null,
+        github: "https://github.com/laurasalasarrabal/cloud-infrastructure",
         documentation: null
     },
 
@@ -260,7 +260,7 @@ const PROJECTS = [
             "Preparar un entorno de desarrollo."
         ],
         result: "Entorno web local configurado y verificado.",
-        github: null,
+        github: "https://github.com/laurasalasarrabal/web-infrastructure",
         documentation: null
     },
 
@@ -278,7 +278,7 @@ const PROJECTS = [
             "Integrar documentación técnica.",
             "Publicar el portfolio mediante GitHub Pages."
         ],
-        result: "Portfolio técnico actualmente en desarrollo.",
+        result: "Portfolio técnico publicado mediante GitHub Pages.",
         github: "https://github.com/laurasalasarrabal/laurasalasarrabal.github.io",
         documentation: null
     }
@@ -290,41 +290,49 @@ const PROJECTS = [
    ========================================= */
 
 const CATEGORIES = {
+
     all: {
         label: "Todos los proyectos",
         icon: "layout-grid",
         color: "#a78bfa"
     },
+
     security: {
         label: "Seguridad y redes",
         icon: "shield-check",
         color: "#a78bfa"
     },
+
     cloud: {
         label: "Cloud y virtualización",
         icon: "cloud",
         color: "#60a5fa"
     },
+
     systems: {
         label: "Administración de sistemas",
         icon: "server",
         color: "#34d399"
     },
+
     documentation: {
         label: "Gestión del conocimiento",
         icon: "book-open",
         color: "#fbbf24"
     },
+
     web: {
         label: "Infraestructura web",
         icon: "globe",
         color: "#f472b6"
     },
+
     automation: {
         label: "Automatización",
         icon: "workflow",
         color: "#22d3ee"
     }
+
 };
 
 window.PROJECTS = PROJECTS;
